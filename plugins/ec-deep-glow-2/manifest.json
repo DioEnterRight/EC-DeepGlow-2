@@ -15,7 +15,8 @@
    "min": 0,
    "max": 400,
    "decimals": 1,
-   "sliderMax": 100
+   "sliderMax": 100,
+   "group": "Input"
   },
   {
    "id": "softness",
@@ -25,7 +26,8 @@
    "min": 0,
    "max": 100,
    "decimals": 1,
-   "sliderMax": 100
+   "sliderMax": 100,
+   "group": "Input"
   },
   {
    "id": "radius",
@@ -84,7 +86,8 @@
    "default": 1.0,
    "min": 0.2,
    "max": 5,
-   "decimals": 2
+   "decimals": 2,
+   "group": "Style/Gamma Correction"
   },
   {
    "id": "radius_r",
@@ -93,7 +96,8 @@
    "default": 1.0,
    "min": 0.01,
    "max": 8,
-   "decimals": 3
+   "decimals": 3,
+   "group": "Style/Chromatic Aberration"
   },
   {
    "id": "radius_g",
@@ -102,7 +106,8 @@
    "default": 1.0,
    "min": 0.01,
    "max": 8,
-   "decimals": 3
+   "decimals": 3,
+   "group": "Style/Chromatic Aberration"
   },
   {
    "id": "radius_b",
@@ -111,7 +116,8 @@
    "default": 1.0,
    "min": 0.01,
    "max": 8,
-   "decimals": 3
+   "decimals": 3,
+   "group": "Style/Chromatic Aberration"
   },
   {
    "id": "aspect",
@@ -120,7 +126,8 @@
    "default": 1.0,
    "min": 0.1,
    "max": 10,
-   "decimals": 3
+   "decimals": 3,
+   "group": "Style/Aspect Ratio"
   },
   {
    "id": "chroma",
@@ -130,7 +137,8 @@
    "min": 0,
    "max": 100,
    "decimals": 1,
-   "sliderMax": 100
+   "sliderMax": 100,
+   "group": "Style/Chromatic Aberration"
   },
   {
    "id": "tint_amount",
@@ -140,7 +148,8 @@
    "min": 0,
    "max": 100,
    "decimals": 1,
-   "sliderMax": 100
+   "sliderMax": 100,
+   "group": "Style/Tint"
   },
   {
    "id": "tint_low",
@@ -151,7 +160,8 @@
     0.45,
     0.1,
     1.0
-   ]
+   ],
+   "group": "Style/Tint"
   },
   {
    "id": "tint_mid",
@@ -162,7 +172,8 @@
     0.75,
     0.45,
     1.0
-   ]
+   ],
+   "group": "Style/Tint"
   },
   {
    "id": "tint_high",
@@ -173,7 +184,8 @@
     0.95,
     0.85,
     1.0
-   ]
+   ],
+   "group": "Style/Tint"
   },
   {
    "id": "dirt_amount",
@@ -183,7 +195,8 @@
    "min": 0,
    "max": 100,
    "decimals": 1,
-   "sliderMax": 100
+   "sliderMax": 100,
+   "group": "Lens Dirt Texture"
   },
   {
    "id": "dirt_scale",
@@ -192,7 +205,8 @@
    "default": 1.0,
    "min": 0.05,
    "max": 10,
-   "decimals": 2
+   "decimals": 2,
+   "group": "Lens Dirt Texture"
   },
   {
    "id": "dirt_contrast",
@@ -201,7 +215,8 @@
    "default": 1.0,
    "min": 0.05,
    "max": 8,
-   "decimals": 2
+   "decimals": 2,
+   "group": "Lens Dirt Texture"
   },
   {
    "id": "dirt_seed",
@@ -211,7 +226,8 @@
    "min": 1,
    "max": 9999,
    "decimals": 0,
-   "sliderMax": 100
+   "sliderMax": 100,
+   "group": "Lens Dirt Texture"
   },
   {
    "id": "src_opacity",
@@ -237,7 +253,8 @@
     "Linear Dodge",
     "Overlay",
     "Soft Light"
-   ]
+   ],
+   "group": "Style"
   },
   {
    "id": "tonemap",
@@ -251,7 +268,8 @@
     "Filmic",
     "Reinhard 2",
     "Lottes"
-   ]
+   ],
+   "group": "Style/Tone Mapping"
   },
   {
    "id": "quality",
@@ -266,7 +284,8 @@
     "High",
     "Extreme",
     "Custom"
-   ]
+   ],
+   "group": "Quality"
   },
   {
    "id": "glow_only",
@@ -282,7 +301,8 @@
    "options": [
     "Luminance",
     "Chrominance"
-   ]
+   ],
+   "group": "Input"
   },
   {
    "id": "ca_mode",
@@ -293,7 +313,8 @@
     "Radius Offset",
     "Pixel Offset",
     "Both"
-   ]
+   ],
+   "group": "Style/Chromatic Aberration"
   },
   {
    "id": "tm_mix",
@@ -303,7 +324,8 @@
    "min": 0,
    "max": 100,
    "decimals": 1,
-   "sliderMax": 100
+   "sliderMax": 100,
+   "group": "Style/Tone Mapping"
   },
   {
    "id": "dither",
@@ -313,7 +335,8 @@
    "min": 0,
    "max": 100,
    "decimals": 1,
-   "sliderMax": 100
+   "sliderMax": 100,
+   "group": "Quality"
   },
   {
    "id": "sat_bias",
@@ -323,13 +346,15 @@
    "min": 0,
    "max": 100,
    "decimals": 1,
-   "sliderMax": 100
+   "sliderMax": 100,
+   "group": "Input"
   },
   {
    "id": "angle_enable",
    "name": "Enable Angle",
    "type": "checkbox",
-   "default": false
+   "default": false,
+   "group": "Style/Aspect Ratio"
   },
   {
    "id": "angle",
@@ -339,7 +364,8 @@
    "min": -360,
    "max": 360,
    "decimals": 1,
-   "sliderMax": 360
+   "sliderMax": 360,
+   "group": "Style/Aspect Ratio"
   },
   {
    "id": "view",
@@ -370,7 +396,8 @@
     "Red",
     "Green",
     "Blue"
-   ]
+   ],
+   "group": "Style/Chromatic Aberration"
   },
   {
    "id": "ab_order",
@@ -384,7 +411,8 @@
     "GBR",
     "BRG",
     "BGR"
-   ]
+   ],
+   "group": "Style/Chromatic Aberration"
   },
   {
    "id": "tint_style",
@@ -394,7 +422,8 @@
    "options": [
     "3-Tone",
     "Inner / Outer"
-   ]
+   ],
+   "group": "Style/Tint"
   },
   {
    "id": "tint_blend",
@@ -408,7 +437,8 @@
     "Screen",
     "Overlay",
     "Soft Light"
-   ]
+   ],
+   "group": "Style/Tint"
   },
   {
    "id": "tint_inner",
@@ -419,7 +449,8 @@
     0.9,
     0.7,
     1.0
-   ]
+   ],
+   "group": "Style/Tint"
   },
   {
    "id": "tint_outer",
@@ -430,7 +461,8 @@
     0.4,
     1.0,
     1.0
-   ]
+   ],
+   "group": "Style/Tint"
   },
   {
    "id": "tint_strength",
@@ -440,7 +472,8 @@
    "min": 0,
    "max": 100,
    "decimals": 1,
-   "sliderMax": 100
+   "sliderMax": 100,
+   "group": "Style/Tint"
   },
   {
    "id": "q_downsample",
@@ -450,7 +483,8 @@
    "min": 0,
    "max": 6,
    "decimals": 0,
-   "sliderMax": 6
+   "sliderMax": 6,
+   "group": "Quality"
   },
   {
    "id": "q_steps",
@@ -460,7 +494,8 @@
    "min": 1,
    "max": 8,
    "decimals": 0,
-   "sliderMax": 8
+   "sliderMax": 8,
+   "group": "Quality"
   },
   {
    "id": "q_iterations",
@@ -470,13 +505,15 @@
    "min": 1,
    "max": 15,
    "decimals": 0,
-   "sliderMax": 15
+   "sliderMax": 15,
+   "group": "Quality"
   },
   {
    "id": "half_float",
    "name": "Half Float",
    "type": "checkbox",
-   "default": false
+   "default": false,
+   "group": "Quality"
   },
   {
    "id": "iris_blades",
@@ -486,7 +523,8 @@
    "min": 0,
    "max": 16,
    "decimals": 0,
-   "sliderMax": 16
+   "sliderMax": 16,
+   "group": "Iris"
   },
   {
    "id": "iris_rotation",
@@ -496,7 +534,8 @@
    "min": -360,
    "max": 360,
    "decimals": 1,
-   "sliderMax": 360
+   "sliderMax": 360,
+   "group": "Iris"
   },
   {
    "id": "iris_iterations",
@@ -506,7 +545,8 @@
    "min": 1,
    "max": 64,
    "decimals": 0,
-   "sliderMax": 64
+   "sliderMax": 64,
+   "group": "Iris"
   },
   {
    "id": "iris_easing",
@@ -516,7 +556,8 @@
    "min": 0,
    "max": 100,
    "decimals": 1,
-   "sliderMax": 100
+   "sliderMax": 100,
+   "group": "Iris"
   },
   {
    "id": "iris_quality",
@@ -527,7 +568,8 @@
     "Low",
     "Standard",
     "High"
-   ]
+   ],
+   "group": "Iris"
   },
   {
    "id": "dirt_inherit",
@@ -537,7 +579,8 @@
    "min": 0,
    "max": 100,
    "decimals": 1,
-   "sliderMax": 100
+   "sliderMax": 100,
+   "group": "Lens Dirt Texture"
   },
   {
    "id": "dirt_exposure",
@@ -547,7 +590,8 @@
    "min": -6,
    "max": 6,
    "decimals": 2,
-   "sliderMax": 6
+   "sliderMax": 6,
+   "group": "Lens Dirt Texture"
   },
   {
    "id": "dirt_gamma",
@@ -556,13 +600,15 @@
    "default": 1.0,
    "min": 0.1,
    "max": 6,
-   "decimals": 2
+   "decimals": 2,
+   "group": "Lens Dirt Texture"
   },
   {
    "id": "dither_mono",
    "name": "Dither Monochromatic",
    "type": "checkbox",
-   "default": true
+   "default": true,
+   "group": "Quality"
   },
   {
    "id": "iris_opacity",
@@ -572,7 +618,8 @@
    "min": 0,
    "max": 100,
    "decimals": 1,
-   "sliderMax": 100
+   "sliderMax": 100,
+   "group": "Iris"
   },
   {
    "id": "iris_aspect",
@@ -581,13 +628,15 @@
    "default": 1.0,
    "min": 0.1,
    "max": 10,
-   "decimals": 3
+   "decimals": 3,
+   "group": "Iris"
   },
   {
    "id": "iris_continuous",
    "name": "Continuous Rasterization",
    "type": "checkbox",
-   "default": true
+   "default": true,
+   "group": "Iris"
   }
  ]
 }
