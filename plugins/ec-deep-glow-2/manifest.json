@@ -37,7 +37,8 @@
    "min": 1,
    "max": 5000,
    "decimals": 1,
-   "sliderMax": 1000
+   "sliderMax": 1000,
+   "group": "Main"
   },
   {
    "id": "exposure",
@@ -47,7 +48,8 @@
    "min": -8,
    "max": 12,
    "decimals": 2,
-   "sliderMax": 6
+   "sliderMax": 6,
+   "group": "Main"
   },
   {
    "id": "intensity",
@@ -57,7 +59,8 @@
    "min": 0,
    "max": 1000,
    "decimals": 1,
-   "sliderMax": 300
+   "sliderMax": 300,
+   "group": "Main"
   },
   {
    "id": "glow_mode",
@@ -68,7 +71,8 @@
     "Inverse Square",
     "Exponential",
     "Lens Iris"
-   ]
+   ],
+   "group": "Main"
   },
   {
    "id": "falloff",
@@ -77,7 +81,8 @@
    "default": 2.0,
    "min": 0.25,
    "max": 4,
-   "decimals": 2
+   "decimals": 2,
+   "group": "Main"
   },
   {
    "id": "gamma",
@@ -237,7 +242,8 @@
    "min": 0,
    "max": 100,
    "decimals": 1,
-   "sliderMax": 100
+   "sliderMax": 100,
+   "group": "View"
   },
   {
    "id": "blend",
@@ -254,7 +260,7 @@
     "Overlay",
     "Soft Light"
    ],
-   "group": "Style"
+   "group": "Main"
   },
   {
    "id": "tonemap",
@@ -291,7 +297,8 @@
    "id": "glow_only",
    "name": "Glow Only",
    "type": "checkbox",
-   "default": false
+   "default": false,
+   "group": "View"
   },
   {
    "id": "thr_mode",
@@ -376,13 +383,15 @@
     "Composite",
     "Glow Only",
     "Threshold Matte"
-   ]
+   ],
+   "group": "View"
   },
   {
    "id": "unmult",
    "name": "Unmult",
    "type": "checkbox",
-   "default": true
+   "default": true,
+   "group": "View"
   },
   {
    "id": "pixel_channels",
